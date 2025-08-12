@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu Toko Kopi</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #f5f5f5;
+      color: #3e2723;
+    }
+
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1400&q=80');
+      background-size: cover;
+      background-position: center;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+
+    .hero h1 {
+      background-color: rgba(0,0,0,0.5);
+      padding: 20px 30px;
+      border-radius: 12px;
+      font-size: 36px;
+      margin: 0;
+    }
+
+    /* Bagian Alamat */
+    .address {
+      text-align: center;
+      background-color: #fff;
+      padding: 20px;
+      font-size: 18px;
+      color: #6d4c41;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .menu {
+      display: grid;
+      gap: 25px;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .item {
+      background: #ffffff;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .item:hover {
+      transform: scale(1.02);
+    }
+
+    .item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .item-content {
+      padding: 20px;
+    }
+
+    .item h2 {
+      margin: 0 0 10px;
+      font-size: 22px;
+      color: #5d4037;
+    }
+
+    .item p {
+      margin: 0 0 8px;
+      font-size: 15px;
+      color: #6d4c41;
+    }
+
+    .price {
+      font-weight: bold;
+      font-size: 16px;
+      color: #795548;
+      margin-top: 10px;
+    }
+
+    .btn {
+      margin-top: 15px;
+      display: inline-block;
+      background: #25D366;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-size: 14px;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #128C7E;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <h1>☕ Selamat Datang di Toko Kopi ꦒꦶꦭꦁ ꦫꦩꦝꦤ</h1>
+  </div>
+
+  <!-- Bagian Alamat -->
+  <div class="address">
+    <p><strong>Alamat Toko:</strong> Jl. Sukamantri II No.219, Sukaluyu, Kec. Cibeunying Kaler, Kota Bandung, Jawa Barat 40123</p>
+    <p><strong>Hubungi Kami:</strong> 📞 +62 857 9772 9913 
+    <a href="https://www.instagram.com/jikitaka_toji?igsh=b3A4ZnVramQ1dGd0">KOPI JIKITAKATOJI</a>
+    
+  </div>
+
+  <div class="menu">
+    <div class="item">
+      <div class="item-content">
+        <h2>Espresso</h2>
+        <img src="Espresso.jpg">
+        <p>Shot kopi pekat dan kuat</p>
+        <p class="price">Rp18.000</p>
+        <a href="https://wa.me/6285797729913?text=Halo%20saya%20mau%20pesan%20Espresso" class="btn" target="_blank">Pesan via WA</a>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-content">
+        <h2>Cappuccino</h2>
+        <img src="Cappuccino.jpg">
+        <p>Kopi susu dengan foam lembut</p>
+        <p class="price">Rp25.000</p>
+        <a href="https://wa.me/6285797729913?text=Halo%20saya%20mau%20pesan%20Cappuccino" class="btn" target="_blank">Pesan via WA</a>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-content">
+        <h2>Latte</h2>
+        <img src="Latte.jpg">
+        <p>Espresso dan susu creamy</p>
+        <p class="price">Rp26.000</p>
+        <a href="https://wa.me/6285797729913?text=Halo%20saya%20mau%20pesan%20Latte" class="btn" target="_blank">Pesan via WA</a>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-content">
+        <h2>Americano</h2>
+        <img src="Americano.jpg">
+        <p>Espresso dengan air panas</p>
+        <p class="price">Rp20.000</p>
+        <a href="https://wa.me/6285797729913?text=Halo%20saya%20mau%20pesan%20Americano" class="btn" target="_blank">Pesan via WA</a>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-content">
+        <h2>Es Kopi Susu Gula Aren</h2>
+        <img src="Es Kopi Susu Gula Aren.jpg">
+        <p>Kopi susu dengan gula aren khas</p>
+        <p class="price">Rp23.000</p>
+        <a href="https://wa.me/6285797729913?text=Halo%20saya%20mau%20pesan%20Es%20Kopi%20Susu%20Gula%20Aren" class="btn" target="_blank">Pesan via WA</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
